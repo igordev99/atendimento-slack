@@ -1,0 +1,4 @@
+import { type RootRoute } from "@tanstack/react-router";
+declare const _default: (parentRoute: RootRoute) => import("@tanstack/react-router").Route<RootRoute<undefined, {}, import("@tanstack/router-core").AnyContext, import("@tanstack/router-core").AnyContext, {}, undefined, unknown, unknown>, "/demo/call-tool", "/demo/call-tool", string, "/demo/call-tool", undefined, import("@tanstack/router-core").ResolveParams<"/demo/call-tool">, import("@tanstack/router-core").AnyContext, import("@tanstack/router-core").AnyContext, import("@tanstack/router-core").AnyContext, {}, undefined, unknown, unknown>;
+export default _default;
+//# sourceMappingURL=call-tool.d.ts.map

@@ -1,0 +1,4 @@
+import { type RootRoute } from "@tanstack/react-router";
+declare const _default: (parentRoute: RootRoute) => import("@tanstack/react-router").Route<RootRoute<undefined, {}, import("@tanstack/router-core").AnyContext, import("@tanstack/router-core").AnyContext, {}, undefined, unknown, unknown>, "/demo/workflows", "/demo/workflows", string, "/demo/workflows", undefined, import("@tanstack/router-core").ResolveParams<"/demo/workflows">, import("@tanstack/router-core").AnyContext, import("@tanstack/router-core").AnyContext, import("@tanstack/router-core").AnyContext, {}, undefined, unknown, unknown>;
+export default _default;
+//# sourceMappingURL=workflows.d.ts.map

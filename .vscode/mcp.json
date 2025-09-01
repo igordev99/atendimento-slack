@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "atendimento-slack": {
+      "type": "http",
+      "url": "https://localhost-2040c66e.deco.host/mcp"
+    }
+  }
+}
